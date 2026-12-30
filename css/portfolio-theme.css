@@ -1,0 +1,276 @@
+/* =========================================
+   MINIMAL BLACK & WHITE PORTFOLIO THEME
+   ========================================= */
+
+/* Global */
+body {
+    background: #ffffff;
+    color: #555555;
+}
+
+a,
+a:visited {
+    color: #111111;
+}
+
+a:hover,
+a:focus {
+    color: #777777;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #111111;
+}
+
+/* Buttons */
+.button,
+button,
+input[type="submit"] {
+    background: #111111;
+    color: #ffffff;
+    border: 1px solid #111111;
+    transition: all 0.3s ease;
+}
+
+.button:hover,
+button:hover,
+input[type="submit"]:hover {
+    background: #ffffff;
+    color: #111111;
+}
+
+/* Header */
+header {
+    background: #ffffff;
+}
+
+header .top-bar {
+    background: #ffffff;
+}
+
+header .main-navigation li a {
+    color: #111111;
+}
+
+/* Intro / Hero */
+#intro {
+    background-color: #111111;
+}
+
+#intro h1,
+#intro h5,
+#intro p,
+#intro a {
+    color: #ffffff;
+}
+
+#intro .intro-position span {
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* About */
+#about {
+    background: #ffffff;
+    color: #555555;
+}
+
+#about h2,
+#about h3 {
+    color: #111111;
+}
+
+/* Resume */
+#resume {
+    background: #f5f5f5;
+}
+
+#resume h2,
+#resume h3,
+#resume h4 {
+    color: #111111;
+}
+
+#resume .timeline-ico {
+    background: #111111;
+}
+
+/* Portfolio */
+#portfolio {
+    background: #ffffff;
+}
+
+#portfolio h2 {
+    color: #111111;
+}
+
+/* Services */
+#services {
+    background: #f5f5f5;
+}
+
+#services h2,
+#services h3 {
+    color: #111111;
+}
+
+/* Stats */
+#stats {
+    background: #111111;
+    color: #ffffff;
+}
+
+#stats h1,
+#stats h3,
+#stats p {
+    color: #ffffff;
+}
+
+/* Contact */
+#contact {
+    background: #111111;
+    color: #cccccc;
+}
+
+#contact h2,
+#contact h3 {
+    color: #ffffff;
+}
+
+#contact a {
+    color: #ffffff;
+}
+
+/* Footer */
+footer {
+    background: #ffffff;
+    color: #555555;
+}
+
+footer a {
+    color: #111111;
+}
+
+/* Remove pink accent colors */
+#resume .resume-header h2,
+.section-intro h5,
+.section-intro h1 {
+    color: #111111;
+}
+
+/* Smooth transitions */
+a,
+button,
+.button {
+    transition: all 0.3s ease;
+}
+/* Strong black and white theme overrides */
+
+body,
+html {
+    background: #ffffff !important;
+    color: #333333 !important;
+}
+
+#about,
+#portfolio,
+#contact,
+#resume,
+#services,
+#stats,
+footer,
+header {
+    background-color: #ffffff !important;
+}
+
+#intro {
+    background-color: #111111 !important;
+}
+
+#intro *,
+#stats *,
+#contact * {
+    color: #ffffff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #111111 !important;
+}
+
+a:hover {
+    color: #555555 !important;
+}
+
+button,
+.button,
+input[type="submit"] {
+    background: #111111 !important;
+    color: #ffffff !important;
+    border-color: #111111 !important;
+}
+/* Monochrome hero section */
+#intro {
+    background-image: none !important;
+    background-color: #111111 !important;
+}
+
+#intro::before {
+    background: rgba(0, 0, 0, 0.5) !important;
+}
+/* Keep hero text visible */
+#intro h1,
+#intro h2,
+#intro h3,
+#intro h5,
+#intro p,
+#intro span,
+#intro a {
+    color: #ffffff !important;
+}
+
+#intro .button {
+    color: #111111 !important;
+    background: #ffffff !important;
+    border-color: #ffffff !important;
+}
+
+#intro .button:hover {
+    color: #ffffff !important;
+    background: transparent !important;
+}
+
+/* Header logo - minimal black theme */
+header .logo a,
+header .logo a:visited,
+header .logo a:hover {
+    color: #111111 !important;
+}
+
+header .logo {
+    background: transparent !important;
+}
+/* Remove pink header accents */
+header .logo a,
+header .logo a:visited,
+header .logo a:hover {
+    color: #111111 !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+}
+
+/* Remove pink hamburger menu lines */
+header .menu-toggle span,
+header .menu-toggle span::before,
+header .menu-toggle span::after,
+header .menu-icon span,
+header .menu-icon span::before,
+header .menu-icon span::after {
+    background-color: #111111 !important;
+    box-shadow: none !important;
+}
+
+/* Remove pink borders and shadows */
+header,
+header * {
+    text-shadow: none !important;
+}
